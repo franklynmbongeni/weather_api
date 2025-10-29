@@ -37,7 +37,7 @@ class WeatherApp(QWidget):
         self.description_label.setAlignment(Qt.AlignCenter)
         self.emoji_label.setAlignment(Qt.AlignCenter)
 
-        # Styling
+        # Styling css
         self.city_label.setObjectName("City_label")
         self.city_input.setObjectName("City_input")
         self.get_weather_button.setObjectName("Get_weather_button")
