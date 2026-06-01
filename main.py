@@ -76,8 +76,8 @@ class WeatherApp(QWidget):
         self.get_weather_button.clicked.connect(self.get_weather)
 
     def get_weather(self):
-
-        api_key = "f8211f8128e37808c1715dab20314b4b"
+        #insert your api key here
+        api_key = "insert your api key here"
         city = self.city_input.text()
         url = f"https://api.openweathermap.org/data/2.5/weather?q={city}&appid={api_key}"
 
